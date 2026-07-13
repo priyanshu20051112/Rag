@@ -1,0 +1,77 @@
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment Variables
+.env
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================
+# Flask
+# ==========================
+
+instance/
+.flaskenv
+
+# ==========================
+# Uploaded PDFs
+# ==========================
+
+app/uploads/*
+!app/uploads/.gitkeep
+
+# ==========================
+# FAISS Vector Database
+# ==========================
+
+app/vectordb/*
+!app/vectordb/.gitkeep
+
+# SQLite
+*.db
+*.sqlite3
+
+# Temporary Files
+*.tmp
+*.bak
